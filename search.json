@@ -1,5 +1,26 @@
 [
   {
+    "objectID": "teaching.html",
+    "href": "teaching.html",
+    "title": "Teaching",
+    "section": "",
+    "text": "Sorbonne Université\n\nTD\nTP\n\n\n\n\nSorbonne Université\n\nTD\n\n\n\n\n\n\n\n(Class of Chloé Sabban)\nPreparation of oral exam exercises throughout the year on various subjects. “Colles” are oral exams which last 1 hour with groups of 3 students. I give them various exercises on the week’s topic which they have to solve at the blackboard individually."
+  },
+  {
+    "objectID": "teaching.html#teaching-experience",
+    "href": "teaching.html#teaching-experience",
+    "title": "Teaching",
+    "section": "",
+    "text": "Sorbonne Université\n\nTD\nTP\n\n\n\n\nSorbonne Université\n\nTD\n\n\n\n\n\n\n\n(Class of Chloé Sabban)\nPreparation of oral exam exercises throughout the year on various subjects. “Colles” are oral exams which last 1 hour with groups of 3 students. I give them various exercises on the week’s topic which they have to solve at the blackboard individually."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Personal Page",
+    "section": "",
+    "text": "Hello!\nWelcome to my webpage! I am currently a PhD candidate in mathematics / probability at INRIA in the MATHNET Team under the supervision of Bartek Błaszczyszyn (INRIA) and  Julien de Rosny  (Institut Langevin). My PhD is funded by the PSL Grand Projet Smart Waves  under the name “GeoSto4RIS”.\nI work on probabilistic models arising in wireless networks. Currently my research focuses on continuum percolation and their applications to telecommunications.\n\nEmail · GitHub · CV"
+  },
+  {
     "objectID": "about.html",
     "href": "about.html",
     "title": "About",
@@ -26,27 +47,6 @@
     "title": "About",
     "section": "Education",
     "text": "Education\n\nPhD in Mathematics and Probability, ENS Paris - INRIA, 2026–present\nMaster’s degree in Probability, Sorbonne Université, 2023–2025\nMaster’s degree in Optics, Université Jean Monnet, 2021-2022\nEngineering course in Optical Engineering, Institut d’Optique, 2019–2022\nClasse prépa MPSI/MP, Paul Valéry, 2017-2019"
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Personal Page",
-    "section": "",
-    "text": "Hello!\nWelcome to my webpage! I am currently a PhD candidate in mathematics / probability at INRIA in the MATHNET Team under the supervision of Bartek Błaszczyszyn (INRIA) and  Julien de Rosny  (Institut Langevin). My PhD is funded by the PSL Grand Projet Smart Waves  under the name “GeoSto4RIS”.\nI work on probabilistic models arising in wireless networks. Currently my research focuses on continuum percolation and their applications to telecommunications.\n\nEmail · GitHub · CV"
-  },
-  {
-    "objectID": "teaching.html",
-    "href": "teaching.html",
-    "title": "Teaching",
-    "section": "",
-    "text": "Sorbonne Université\n\nTD\nTP\nPartial Exam correction\n\n\n\n\n\n\n\n(Class of Chloé Sabban)\nPreparation of oral exam exercises throughout the year on various subjects. “Colles” are oral exams which last 1 hour with groups of 3 students. I give them various exercises on the week’s topic which they have to solve at the blackboard individually."
-  },
-  {
-    "objectID": "teaching.html#teaching-experience",
-    "href": "teaching.html#teaching-experience",
-    "title": "Teaching",
-    "section": "",
-    "text": "Sorbonne Université\n\nTD\nTP\nPartial Exam correction\n\n\n\n\n\n\n\n(Class of Chloé Sabban)\nPreparation of oral exam exercises throughout the year on various subjects. “Colles” are oral exams which last 1 hour with groups of 3 students. I give them various exercises on the week’s topic which they have to solve at the blackboard individually."
   },
   {
     "objectID": "research.html",
