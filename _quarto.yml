@@ -1,8 +1,11 @@
 project:
   type: website
+  ressource:
+   - googlecc469adac5ddc37a.html
 
 website:
   title: "Simon Steinlin"
+  description: "Personal academic website - mathematics, probability and continuum percolation"
   site-url: "https://zetsy0.github.io"
   navbar:
     left:
