@@ -20,7 +20,23 @@ In particular, I am interested in:
 
 Currently we're finalizing a paper with my supervisor proving the existence of a phase transition for the Visibility-Relay Model which we introduced to model Line of Sight communication network in random environments. This work is reminiscent of the article by Hirsch, Janel & Cali (<a href = "https://arxiv.org/abs/1710.11407" target="_blank" >Continuum percolation for Cox point processes</a>). The arguments follow roughly the same structure but some of their techniques do not work for our case and we find other solutions.
 
-I will be presenting this <a href="files/research/posters/geosto26.pdf"target = "_blank"> poster </a> in Rouen for the <a href = "https://geosto26.sciencesconf.org/" target="_blank"> GeoSto26</a> conference.
+I presented this <a href="files/research/posters/geosto26.pdf"target = "_blank"> poster </a> in Rouen for the <a href = "https://geosto26.sciencesconf.org/" target="_blank"> GeoSto26</a> conference in September.
+
+### Uniqueness of the infinite component for the Visibility-Relay Model for $d\geq 2$
+
+Another potential article about the uniqueness of the infinite component. It uses very classical arguments, using the insertion tolerance and Burton-Keane-type arguments. It also relies on results on the infinite component of the vacant of the boolean model. It is not particularly ingenious or innovative but it is an important result to have in the study of this model.
+
+### Study of the sparse-obstacle regime of the Visibility-Relay Model - Connection to the RCM
+
+We study the asymptotic of the critical density value as the obstacle density goes to 0. Given a specific rescaling, we obtain finite-window convergence to the exponential kernel Random Connection Model (RCM). Using this, we show that the rescaled model's critical density converges to the critical density of the RCM. The proof of this result involves amongst other things the proof that the RCM has truncation continuity: the critical value of the truncated model converges to the critical value of the full model as the truncation goes to infinity.
+
+### Study of the near-critical regime of the Visibility-Relay Model
+
+Still a very early draft, it needs to be checked further to even be called a tentative paper. However it seems that we have been able to prove that the critical density of the Visibility-Relay Model diverges as the obstacle density approaches the critical boolean intensity by below. This is a natural result to expect but not at all trivial.
+
+### Under progress as of November 2026
+
+A shape theorem and related results for the Visibility-Relay Model.
 
 ## Past Projects
 
