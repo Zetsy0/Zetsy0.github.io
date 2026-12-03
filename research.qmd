@@ -13,6 +13,8 @@ In particular, I am interested in:
 - Random geometric graphs
 - Mathematical models of wireless networks
 
+Currently I am studying the Visibility-Relay Model which is a model I introduced to study random graphs arising in line-of-sight telecommunication.
+
 
 ## Current projects
 
